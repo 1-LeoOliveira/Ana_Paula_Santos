@@ -1,14 +1,13 @@
-// Dados de contato ainda não confirmados pela cliente — placeholders para
-// substituir antes da publicação (buscar também em torno de "TODO:").
 export const site = {
   name: "Ana Paula dos Santos",
   crp: "CRP 04/66888",
   role: "Psicóloga Clínica",
-  phone: "(00) 00000-0000", // TODO: número real de WhatsApp
-  whatsappNumber: "5500000000000", // TODO: DDI+DDD+número, somente dígitos
-  email: "contato@anapauladossantos.com.br", // TODO: e-mail real
-  city: "Sua Cidade – UF", // TODO: cidade/estado do atendimento presencial
-  instagram: "@anapauladossantos.psi", // TODO: Instagram real
+  phone: "(32) 99121-5979",
+  whatsappNumber: "5532991215979",
+  email: "anapsantospsico@gmail.com",
+  address: "Rua Sete de Setembro, 151, Sala 3A — Matosinhos, São João del Rei – MG",
+  instagram: "@anapsico.ofc",
+  instagramUrl: "https://www.instagram.com/anapsico.ofc",
 };
 
 export const nav = [

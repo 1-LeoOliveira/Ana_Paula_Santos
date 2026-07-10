@@ -57,7 +57,10 @@ export function Contact() {
                 <dt className="flex items-center gap-1.5 text-xs uppercase tracking-[0.15em] text-paper/45">
                   <MapPin size={13} /> Atendimento presencial
                 </dt>
-                <dd className="mt-2 text-base text-paper">{site.city}</dd>
+                <dd className="mt-2 text-base text-paper">{site.address}</dd>
+                <dd className="mt-1 text-sm text-paper/60">
+                  Atendimento online também disponível
+                </dd>
               </div>
             </dl>
           </Reveal>

@@ -11,7 +11,14 @@ export function Footer() {
           <p className="mt-1 text-sm text-ink-soft">
             {site.role} · {site.crp}
           </p>
-          <p className="mt-1 text-sm text-ink-soft">{site.instagram}</p>
+          <a
+            href={site.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 inline-block text-sm text-ink-soft transition-colors hover:text-ink"
+          >
+            {site.instagram}
+          </a>
         </div>
 
         <nav className="flex flex-wrap gap-x-6 gap-y-2">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { nav, site } from "@/data/content";
@@ -34,12 +35,21 @@ export function Header() {
       )}
     >
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6 lg:px-8">
-        <a href="#top" className="flex flex-col leading-none">
-          <span className="font-display text-lg font-medium text-ink">
-            {site.name}
-          </span>
-          <span className="mt-1 text-[11px] uppercase tracking-[0.2em] text-ink-soft">
-            {site.crp}
+        <a href="#top" className="flex items-center gap-3">
+          <Image
+            src="/images/logo.jpg"
+            alt={site.name}
+            width={40}
+            height={40}
+            className="h-10 w-10 flex-none rounded-full"
+          />
+          <span className="flex flex-col leading-none">
+            <span className="font-display text-lg font-medium text-ink">
+              {site.name}
+            </span>
+            <span className="mt-1 text-[11px] uppercase tracking-[0.2em] text-ink-soft">
+              {site.crp}
+            </span>
           </span>
         </a>
 
