@@ -34,14 +34,14 @@ export function Header() {
           : "bg-transparent"
       )}
     >
-      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6 lg:px-8">
+      <div className="mx-auto flex h-24 max-w-6xl items-center justify-between px-6 lg:px-8">
         <a href="#top" className="flex items-center gap-3">
           <Image
             src="/images/logo.jpg"
             alt={site.name}
-            width={40}
-            height={40}
-            className="h-10 w-10 flex-none rounded-full"
+            width={64}
+            height={64}
+            className="h-16 w-16 flex-none rounded-full"
           />
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-medium text-ink">
