@@ -1,4 +1,5 @@
 import { audience, services } from "@/data/content";
+import { cn } from "@/lib/utils";
 import { Reveal } from "./ui/reveal";
 import { SectionHeading } from "./ui/section-heading";
 
@@ -39,21 +40,30 @@ export function Services() {
               </span>
             </Reveal>
             <div className="mt-5 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
-              {services.items.map((service, index) => (
-                <Reveal key={service.title} delay={0.08 + index * 0.06} className="h-full">
-                  <div className="h-full bg-paper p-7">
-                    <span className="font-display text-2xl text-gold-dark">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <h3 className="mt-4 font-display text-lg font-medium text-ink">
-                      {service.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                      {service.description}
-                    </p>
-                  </div>
-                </Reveal>
-              ))}
+              {services.items.map((service, index) => {
+                const isLastOdd =
+                  index === services.items.length - 1 &&
+                  services.items.length % 2 === 1;
+                return (
+                  <Reveal
+                    key={service.title}
+                    delay={0.08 + index * 0.06}
+                    className={cn("h-full", isLastOdd && "sm:col-span-2")}
+                  >
+                    <div className="h-full bg-paper p-7">
+                      <span className="font-display text-2xl text-gold-dark">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <h3 className="mt-4 font-display text-lg font-medium text-ink">
+                        {service.title}
+                      </h3>
+                      <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+                        {service.description}
+                      </p>
+                    </div>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </div>

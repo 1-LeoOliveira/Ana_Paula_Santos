@@ -1,7 +1,7 @@
 export const site = {
   name: "Ana Paula dos Santos",
   crp: "CRP 04/66888",
-  role: "Psicóloga Clínica",
+  role: "Psicóloga Clínica e Organizacional",
   phone: "(32) 99121-5979",
   whatsappNumber: "5532991215979",
   email: "anapsantospsico@gmail.com",
@@ -40,6 +40,7 @@ export const about = {
     "Ana Paula dos Santos é psicóloga clínica, registrada no CRP 04/66888, com atuação dedicada ao cuidado da saúde mental de adultos e idosos.",
     "Seu trabalho é pautado na escuta acolhedora, ética e no desenvolvimento de estratégias personalizadas para promover bem-estar, equilíbrio emocional e qualidade de vida.",
     "Atualmente, está em constante aperfeiçoamento profissional, realizando pós-graduação em Psicologia Cognitivo-Comportamental (TCC), além de outras especializações na área da saúde e educação.",
+    "Também atua como psicóloga organizacional, apoiando empresas na avaliação e gestão de riscos psicossociais no ambiente de trabalho, conforme as exigências da nova NR-01.",
   ],
   image: "/images/about.jpg",
 };
@@ -97,6 +98,10 @@ export const services = {
       title: "Relatórios e devolutivas",
       description: "Elaboração de documentos técnicos conforme as normas do Conselho Regional de Psicologia.",
     },
+    {
+      title: "Psicologia organizacional · NR-01",
+      description: "Avaliação de riscos psicossociais e apoio a empresas na adequação à nova Norma Regulamentadora nº 1.",
+    },
   ],
 };
 
@@ -113,26 +118,19 @@ export const differentials = {
   ],
 };
 
-// Depoimentos de exemplo — substituir por depoimentos reais e autorizados
-// antes da publicação.
 export const testimonials = {
   eyebrow: "Depoimentos",
-  title: "Exemplo — a substituir por depoimentos reais",
+  title: "Depoimentos reais de pacientes",
   items: [
     {
       quote:
-        "Encontrei um espaço seguro para entender meus próprios pensamentos e mudar hábitos que me faziam mal há anos.",
-      name: "Paciente — iniciais (ex: M. F.)",
+        "Sempre tive vontade de fazer terapia e nunca conseguia dar esse passo. Depois de uma conversa que tivemos, decidi ir “só para ver como era” — e melhorei 100% em todas as áreas da minha vida. Hoje indico de olhos fechados, porque isso mudou minha vida para muito melhor, num momento em que tudo estava muito difícil.",
+      name: "Paciente",
     },
     {
       quote:
-        "O atendimento online funcionou tão bem quanto o presencial. Me senti acompanhada em cada etapa do processo.",
-      name: "Paciente — iniciais (ex: R. A.)",
-    },
-    {
-      quote:
-        "Profissionalismo e acolhimento na medida certa. Recomendo para quem busca terapia com método e resultado.",
-      name: "Paciente — iniciais (ex: L. S.)",
+        "Em 2024 cheguei no fundo do poço. Foi um ano difícil, mas foi o ano da virada de chave — porque foi a partir do momento em que comecei a terapia que tudo começou a mudar e a fluir. Sozinha eu jamais teria conseguido entender e modificar tanta coisa. Ana Paula faz muita diferença na vida de quem passa por ela.",
+      name: "Paciente",
     },
   ],
 };

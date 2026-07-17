@@ -16,12 +16,12 @@ export function Testimonials() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-3">
+        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2">
           {testimonials.items.map((item, index) => (
-            <Reveal key={item.name} delay={0.12 + index * 0.08} className="h-full">
-              <figure className="flex h-full flex-col justify-between rounded-2xl border border-line bg-paper-raised p-7">
+            <Reveal key={item.quote} delay={0.12 + index * 0.08} className="h-full">
+              <figure className="flex h-full flex-col justify-between rounded-2xl border border-line bg-paper-raised p-8">
                 <Quote className="text-gold" size={28} strokeWidth={1.5} />
-                <blockquote className="mt-5 flex-1 font-display text-lg italic leading-snug text-ink">
+                <blockquote className="mt-5 flex-1 font-display text-lg italic leading-relaxed text-ink">
                   &ldquo;{item.quote}&rdquo;
                 </blockquote>
                 <figcaption className="mt-6 text-sm font-medium text-ink-soft">
